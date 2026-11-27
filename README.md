@@ -31,8 +31,6 @@ Universidad Autónoma de Chile · Chile 🇨🇱
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-_Integración y validación de interfaces web._
-
 **Backend, APIs y desarrollo móvil**
 
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
@@ -66,8 +64,6 @@ _Integración y validación de interfaces web._
 ![SoundDevice](https://img.shields.io/badge/SoundDevice-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PortAudio](https://img.shields.io/badge/PortAudio-505050?style=flat-square)
 
-_Integración, pruebas y validación de servicios de transcripción y captura de audio._
-
 **Investigación y prototipado**
 
 ![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white)
@@ -76,16 +72,12 @@ _Integración, pruebas y validación de servicios de transcripción y captura de
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-_Evaluación de modelos de transcripción local, aceleración por GPU y prototipos de APIs._
-
 **Quality Assurance y testing**
 
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
 ![Django Testing](https://img.shields.io/badge/Django_Testing-092E20?style=flat-square&logo=django&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-_Pruebas funcionales, automatizadas, de integración y regresión; validación de APIs y revisión de pipelines CI/CD._
 
 **Automatización e IoT**
 
