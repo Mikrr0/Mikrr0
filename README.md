@@ -26,9 +26,13 @@ Universidad Autónoma de Chile · Chile 🇨🇱
 
 **Frontend y desarrollo móvil**
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Django Templates](https://img.shields.io/badge/Django_Templates-092E20?style=flat-square&logo=django&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Provider](https://img.shields.io/badge/Provider-0175C2?style=flat-square)
 
 **Backend, APIs y comunicaciones**
 
@@ -36,38 +40,32 @@ Universidad Autónoma de Chile · Chile 🇨🇱
 ![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat-square&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Uvicorn](https://img.shields.io/badge/Uvicorn-465A69?style=flat-square)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square&logo=swagger&logoColor=white)
 ![WebSockets](https://img.shields.io/badge/WebSockets-35495E?style=flat-square)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![HTTPS / WSS](https://img.shields.io/badge/HTTPS_%2F_WSS-005571?style=flat-square)
 
 **Bases de datos y procesamiento de datos**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB Atlas](https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MongoDB local](https://img.shields.io/badge/MongoDB_Local-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white)
-![Python ETL](https://img.shields.io/badge/Data_Pipelines-3776AB?style=flat-square&logo=python&logoColor=white)
-![CSV](https://img.shields.io/badge/CSV_Data-217346?style=flat-square&logo=files&logoColor=white)
+![Cloud Firestore](https://img.shields.io/badge/Cloud_Firestore-F57C00?style=flat-square&logo=firebase&logoColor=white)
+![ETL](https://img.shields.io/badge/ETL-3776AB?style=flat-square&logo=python&logoColor=white)
 
 **Inteligencia artificial y procesamiento de audio**
 
 ![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white)
-![faster-whisper](https://img.shields.io/badge/faster--whisper-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Speechmatics](https://img.shields.io/badge/Speechmatics-252525?style=flat-square)
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
 ![SoundDevice](https://img.shields.io/badge/SoundDevice-3776AB?style=flat-square&logo=python&logoColor=white)
-![PortAudio](https://img.shields.io/badge/PortAudio-505050?style=flat-square)
 
 **Quality Assurance y CI/CD**
 
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
-![Django Testing](https://img.shields.io/badge/Django_Testing-092E20?style=flat-square&logo=django&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 **Automatización e IoT**
@@ -78,11 +76,7 @@ Universidad Autónoma de Chile · Chile 🇨🇱
 **Herramientas y gestión de proyectos**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white)
-![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 ![Scrum](https://img.shields.io/badge/Scrum-326CE5?style=flat-square)
